@@ -1,0 +1,498 @@
+/* Professional Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base Styles */
+body {
+    font-family: 'Poppins', sans-serif; /* Modern font as per requirements */
+    line-height: 1.6;
+    color: #374151; /* Dark grey for text */
+    background: #F3F4F6; /* Light grey background */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Styling */
+header {
+    background: #ffffff; /* Clean white for soft look */
+    color: #374151;
+    text-align: center;
+    padding: 2rem 1rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    position: relative;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.header-icon {
+    font-size: 2.5rem;
+    color: #10b981; /* Soft green */
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin-top: 0.5rem;
+}
+
+/* Main Layout - Dashboard Grid */
+.dashboard {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2-column grid for desktop */
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Card-Based Sections */
+.card {
+    background: #ffffff; /* White cards */
+    border-radius: 20px; /* 20-25px radius */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); /* Soft subtle shadow */
+    padding: 2rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover */
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Lift effect */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #1f2937;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 0.5rem;
+}
+
+.card h2 i {
+    color: #10b981; /* Soft green for icons */
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #6b7280; /* Grey subtitle */
+}
+
+/* Profile Card Styling */
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.profile-image img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e5e7eb;
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #d1d5db; /* Light border */
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #10b981;
+    box-shadow: 0 0 8px rgba(16, 185, 129, 0.2);
+    outline: none;
+}
+
+.toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.toggle label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+button[type="submit"],
+#generate-plan-btn,
+#generate-workout-btn {
+    background: linear-gradient(135deg, #f472b6 0%, #10b981 100%); /* Pastel pink to green */
+    color: white;
+    border: none;
+    padding: 0.9rem 2rem;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 15px rgba(244, 114, 182, 0.3);
+}
+
+button[type="submit"]:hover,
+#generate-plan-btn:hover,
+#generate-workout-btn:hover {
+    background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%); /* Green to blue */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+}
+
+#save-message {
+    margin-top: 1rem;
+    color: #10b981;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* Stats Cards - Large numbers, grey subtitles, circular icons */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.stat-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.stat-card .calculator h3 {
+    font-size: 0.9rem;
+    color: #6b7280; /* Small grey subtitle */
+    margin-bottom: 0.5rem;
+}
+
+.stat-card .calculator p {
+    font-size: 2rem; /* Large bold numbers */
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.stat-icon {
+    font-size: 2rem;
+    color: #ffffff;
+    background: #f472b6; /* Pastel pink */
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Macro Cards - Circular progress-style with pastel colors */
+.macros-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.macro-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+}
+
+.macro-card:hover {
+    transform: translateY(-3px);
+}
+
+.macro-card:nth-child(1) .macro-icon { background: #f472b6; } /* Pink for protein */
+.macro-card:nth-child(2) .macro-icon { background: #10b981; } /* Green for carbs */
+.macro-card:nth-child(3) .macro-icon { background: #8b5cf6; } /* Purple for fats */
+.macro-card:nth-child(4) .macro-icon { background: #3b82f6; } /* Blue for total */
+
+.macro-card .macro h3 {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+}
+
+.macro-card .macro p {
+    font-size: 1.5rem; /* Large number in "ring" */
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.macro-icon {
+    font-size: 1.5rem;
+    color: #ffffff;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Meal Calculator Specific */
+#meal-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+#meal-list li {
+    background: #f9fafb;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.3s ease;
+}
+
+#meal-list li:hover {
+    background: #f3f4f6;
+}
+
+#meal-list button {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#meal-list button:hover {
+    background: #dc2626;
+}
+
+#meal-totals p {
+    margin: 0.5rem 0;
+    font-weight: 600;
+}
+
+/* Diet and Workout Plan Outputs */
+#diet-plan-output, #workout-plan-output {
+    background: #f9fafb;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.5;
+    overflow-x: auto;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Footer */
+footer {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+footer p {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard {
+        grid-template-columns: 1fr; /* Single column on mobile */
+        padding: 1rem;
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    header p {
+        font-size: 1rem;
+    }
+    
+    .card {
+        padding: 1.5rem;
+    }
+    
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .stat-card,
+    .macro-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .stats-grid,
+    .macros-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    #meal-list li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    #meal-list button {
+        margin-top: 0.5rem;
+        align-self: flex-end;
+    }
+    
+    #diet-plan-output, #workout-plan-output {
+        font-size: 0.9rem;
+        padding: 1rem;
+    }
+}
+/* Meal Calculator Specific - Clean and Themed */
+.meal-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2-column grid for form */
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.form-submit {
+    grid-column: span 2; /* Button spans full width */
+    text-align: center;
+}
+
+.meal-list-container h3 {
+    margin-bottom: 1rem;
+    color: #6b7280;
+}
+
+.food-items-list {
+    list-style: none;
+    padding: 0;
+}
+
+.food-items-list li {
+    background: #ffffff; /* White mini-card */
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); /* Soft shadow */
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-items-list li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.food-items-list li::before {
+    content: "🍎"; /* Subtle food icon */
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+}
+
+.food-items-list button {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.food-items-list button:hover {
+    background: #dc2626;
+}
+
+.meal-totals-card {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 1.5rem;
+    border-left: 4px solid #10b981; /* Pastel green accent */
+    margin-top: 2rem;
+}
+
+.meal-totals-card h3 {
+    color: #1f2937;
+    margin-bottom: 1rem;
+}
+
+.meal-totals-card p {
+    margin: 0.5rem 0;
+    font-weight: 600;
+    color: #374151;
+}
+
+/* Responsive adjustments for meal calculator */
+@media (max-width: 768px) {
+    .meal-form-grid {
+        grid-template-columns: 1fr; /* Single column on mobile */
+    }
+    
+    .form-submit {
+        grid-column: span 1;
+    }
+    
+    .food-items-list li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .food-items-list button {
+        margin-top: 0.5rem;
+        align-self: flex-end;
+    }
+}
